@@ -1,0 +1,31 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Split features and target
+
+Perform train-test split
+
+Scale features
+
+Create neural network
+
+Add hidden layers
+
+Compile model
+
+Train model using backpropagation
+
+Predict classes
+
+Evaluate accuracy
+
+Generate confusion matrix
+
+Visualize training results
+
+END

@@ -1,0 +1,27 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Select features and target
+
+Split dataset into training and testing
+
+Scale features
+
+Initialize perceptron model
+
+Train model
+
+Predict output
+
+Calculate accuracy
+
+Generate confusion matrix
+
+Visualize results
+
+END

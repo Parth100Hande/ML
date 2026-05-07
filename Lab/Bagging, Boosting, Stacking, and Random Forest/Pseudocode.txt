@@ -1,0 +1,42 @@
+START
+
+Import libraries
+
+Load MAGIC Gamma Telescope dataset
+
+Handle missing values
+
+Split dataset into features and target
+
+Perform train-test split
+
+Scale features
+
+FOR Bagging:
+    Train Bagging classifier
+    Predict classes
+    Evaluate accuracy
+
+FOR Boosting:
+    Train AdaBoost classifier
+    Predict classes
+    Evaluate accuracy
+
+FOR Stacking:
+    Train base models
+    Train meta-model
+    Predict classes
+    Evaluate accuracy
+
+FOR Random Forest:
+    Train Random Forest classifier
+    Predict classes
+    Evaluate accuracy
+
+Generate confusion matrices
+
+Compare model accuracies
+
+Visualize results
+
+END

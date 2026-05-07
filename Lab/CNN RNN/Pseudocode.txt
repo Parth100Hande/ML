@@ -1,0 +1,24 @@
+START
+
+Import libraries
+
+FOR CNN:
+    Load image dataset
+    Normalize images
+    Build CNN model
+    Train CNN
+    Evaluate accuracy
+    Visualize results
+
+FOR RNN:
+    Load text dataset
+    Tokenize text
+    Pad sequences
+    Build RNN model
+    Train RNN
+    Evaluate accuracy
+    Visualize results
+
+Display outputs
+
+END

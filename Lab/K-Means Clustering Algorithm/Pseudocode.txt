@@ -1,0 +1,27 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Select features
+
+Scale data
+
+Use Elbow Method to find optimal K
+
+Initialize K-Means model
+
+Train model
+
+Assign clusters
+
+Find centroids
+
+Visualize clusters
+
+Analyze clustering results
+
+END

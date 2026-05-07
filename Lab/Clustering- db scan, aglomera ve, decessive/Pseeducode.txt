@@ -1,0 +1,30 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Select features
+
+Scale dataset
+
+FOR DBSCAN:
+    Initialize DBSCAN model
+    Generate clusters
+    Visualize clusters
+
+FOR Agglomerative:
+    Generate dendrogram
+    Train clustering model
+    Visualize clusters
+
+FOR Divisive:
+    Apply recursive splitting
+    Generate clusters
+    Visualize clusters
+
+Compare clustering results
+
+END

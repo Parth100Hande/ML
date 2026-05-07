@@ -1,0 +1,32 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Split dataset into features and target
+
+Perform train-test split
+
+FOR KNN:
+    Train KNN classifier
+    Predict classes
+    Evaluate accuracy
+
+FOR Naive Bayes:
+    Train Naive Bayes classifier
+    Predict classes
+    Evaluate accuracy
+
+FOR Decision Tree:
+    Train Decision Tree classifier
+    Predict classes
+    Evaluate accuracy
+
+Generate confusion matrix
+
+Visualize results
+
+END

@@ -1,0 +1,31 @@
+START
+
+Import libraries
+
+Load dataset
+
+Handle missing values
+
+Split dataset into features and target
+
+Perform train-test split
+
+Scale features
+
+FOR Linear SVM:
+    Train linear SVM model
+    Predict classes
+    Evaluate accuracy
+
+FOR Non-Linear SVM:
+    Train RBF Kernel SVM
+    Predict classes
+    Evaluate accuracy
+
+Generate confusion matrices
+
+Visualize decision boundaries
+
+Display results
+
+END

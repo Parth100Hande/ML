@@ -1,0 +1,31 @@
+START
+
+Import libraries
+
+Load dataset
+
+Preprocess dataset
+
+Split dataset into training and testing
+
+FOR Multiple Regression:
+    Train Linear Regression model
+    Predict output
+    Evaluate performance
+
+FOR Polynomial Regression:
+    Convert features to polynomial form
+    Train model
+    Predict output
+    Evaluate performance
+
+FOR Logistic Regression:
+    Train Logistic model
+    Predict classes
+    Evaluate accuracy
+
+Generate visualizations
+
+Display results
+
+END
